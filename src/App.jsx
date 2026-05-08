@@ -1,8 +1,9 @@
 import React from 'react';
-import { BrowserRouter as Router, Routes, Route } from 'react-router-dom';
+import { HashRouter as Router, Routes, Route } from 'react-router-dom';
 import Navbar from './components/Navbar';
 import Home from './pages/Home';
 import Favorites from './pages/Favorites';
+import RecipeDetail from "./pages/RecipeDetail"; // Importación de la nueva página de detalles
 import './index.css';
 
 function App() {
@@ -14,6 +15,8 @@ function App() {
           <Routes>
             <Route path="/" element={<Home />} />
             <Route path="/favorites" element={<Favorites />} />
+            {/* Nueva ruta dinámica para ver el detalle de cada receta por su ID */}
+            <Route path="/recipe/:id" element={<RecipeDetail />} />
             <Route path="*" element={<Home />} />
           </Routes>
         </main>
