@@ -1,0 +1,36 @@
+.search-bar {
+  display: flex;
+  max-width: 600px;
+  margin: 2rem auto;
+  gap: 10px;
+  background: white;
+  padding: 5px;
+  border-radius: 50px;
+  box-shadow: var(--shadow);
+}
+
+.search-bar input {
+  flex-grow: 1;
+  border: none;
+  padding: 0.8rem 1.5rem;
+  font-size: 1rem;
+  border-radius: 50px;
+  outline: none;
+}
+
+.search-bar button {
+  background: var(--primary);
+  color: white;
+  border: none;
+  padding: 0 1.5rem;
+  border-radius: 50px;
+  cursor: pointer;
+  transition: var(--transition);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.search-bar button:hover {
+  background: var(--primary-dark);
+}
